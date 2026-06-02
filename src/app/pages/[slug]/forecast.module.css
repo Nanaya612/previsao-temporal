@@ -1,0 +1,181 @@
+
+.forecast{
+    display: flex;
+    flex-direction: column;
+    color: #F0FFFF;
+    background: #7261df;
+    font-family: Arial;
+    font-variant-numeric: tabular-nums lining-nums;
+    width: 50%;
+    margin: 0 auto 0 auto;
+    padding: 0 2rem 0 2rem;
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+}
+/* HEADER */
+.forecast_header{
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+.forecast_header_return_link{
+    text-decoration: none;
+    color: #F0FFFF
+}
+.forecast_header_title{
+    font-size: 2.6rem;
+    margin: 5rem auto 2rem auto;
+}
+.forecast_header_return{
+    margin: 4rem;
+    font-size: 1.7rem;
+    position: absolute;
+    left: 0;
+}
+.forecast_header_return:hover{
+    transform: scale(1.15);
+    transition: transform 0.3s ease;
+}
+
+/* ASTRO */
+.forecast_astro{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 50%;
+    margin: auto;
+    padding: 0 1rem 1rem 1rem;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 2px 2px 10px 1px #3f367a;
+}
+.astro_title{
+    text-align: center;
+}
+.astro_sky{
+    height: 80px;
+    font-size: 1.5rem;
+}
+.astro_sky_span{
+    font-size: 1.2rem;
+    margin-left: 2rem;
+}
+.astro_sky_icon{
+    vertical-align: middle;
+    opacity: 0;
+    animation: fadeInUp 0.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+/* DAY */
+.forecast_day{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 50%;
+    margin: 1rem auto 0 auto;
+    padding: 0 1rem 1rem 1rem;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 2px 2px 10px 1px #3f367a;
+}
+.day_title {
+    text-align: center;
+}
+.day_condition{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 80px;
+    font-size: 1.5rem;
+}
+.day_condition_icon{
+    opacity: 0;
+    animation: fadeInUp 0.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+.day_temp{
+    display: flex;
+    justify-content: start;
+    font-size: 1.1rem;
+    margin: 1rem 0 2rem 1.5rem;
+}
+.day_temp_span{
+    margin: auto;
+    font-size: 1.7rem;
+    opacity: 0;
+    animation: fadeInUp 0.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+/* HUMIDITY */
+
+.forecast_humidity{
+    width: 50%;
+    margin: 1rem auto 0 auto;
+    padding: 0 1rem 0.5rem 1rem;
+    border: none;
+    border-top-right-radius: 12px;
+    border-top-left-radius: 12px;
+    box-shadow: 2px 2px 10px 1px #3f367a;
+}
+
+.humidity{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.5rem;
+    padding: 2rem 0 0 0;
+}
+.humidity_icon{
+    opacity: 0;
+    animation: fadeInUp 0.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+@keyframes fadeInUp{
+    from {
+        opacity: 0;
+        transform: translateY(2.5rem);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@media(max-width: 800px){
+    .forecast{
+        width: 80%;
+    }
+    .forecast_header_title{
+        font-size: 1.7rem;
+        margin: 4rem auto 2rem auto;
+    }
+    .forecast_header_return{
+        font-size: 1.5rem;
+        margin: 1rem 0 0 0;
+    }
+    .forecast_astro{
+        width: 80%;
+    }
+    .astro_sky{
+        display: flex;
+        flex-direction: column;
+    }
+    .forecast_day{
+        width: 80%;
+    }
+    .forecast_humidity{
+        width: 80%;
+    }
+}
+
+@media(max-width: 1700px) {
+    .forecast{
+        width: 80%;
+    }
+    .forecast_header_title{
+        font-size: 2rem;
+        margin: 5rem auto 2rem auto;
+    }
+    .forecast_header_return{
+        font-size: 1.5rem;
+        margin: 1rem 0 0 0;
+    }
+}

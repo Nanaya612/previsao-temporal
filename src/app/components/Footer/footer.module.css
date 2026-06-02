@@ -1,0 +1,11 @@
+.footer{
+    display: flex;
+    justify-content: center;
+    border: 1px solid black;
+    padding: 1.2rem;
+    background:#00008B;
+    color: #F0FFFF;
+}
+.footer_title{
+    font-size: 1.625rem;
+}

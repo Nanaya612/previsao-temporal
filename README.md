@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## Esse projeto visa estruturar uma aplicação que simule um blog com o conteúdo focado em pescaria.
 
-## Getting Started
+# Tecnologias
 
-First, run the development server:
+A aplicação usa a tecnologia [Next.js](https://nextjs.org/) para estruturar as funcionalidades do App Router e SEO: com rotas dinâmicas, Server Components, SSR, criação de metadados dinâmicos e com deploy no [Vercel](https://vercel.com/docs).
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+# Funções
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+A aplicação permite visualizar uma lista fixa de cidades com um sistema de busca por barra de pesquisa que facilita encontrar a cidade desejada, cada cidade é conectada a uma página(utilizando as funções do App Router) que exibe informações sobre a previsão temporal diária da cidade, mais a visibilidade dos astros no céu, condição atual do tempo e humidade no ar. Informações essas fornecidas pela API [weatherAPI](https://www.weatherapi.com/). 
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+# Como rodar
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Pré-Requisitos
 
-## Learn More
+- Node.js versão v24.11.1 ou mais recentes
 
-To learn more about Next.js, take a look at the following resources:
+- Gerenciador de Pacotes como: npm ou yarn
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Para as requisições da API é necessário configurar as variáveis de ambiente:
+    1. KEY
+    2. API_URL
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Instalação
 
-## Deploy on Vercel
+- Clone o repositório com comando: `git clone https://github.com/Nanaya612/previsao-temporal`
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Acesse o diretório com `cd previsao-temporal`
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Instale as dependências com `npm install`
+
+## Iniciar
+
+- Rode o comando: `npm run dev` (para desenvolvimento)
+
+- Rode os comandos: `npm run build` e `npm run start` respectivamente (para produção)
+
+- Acesse `http://localhost:3000` no navegador
+
+- Você também pode acessar com o link do deploy no Vercel ao lado: [Previsão Temporal](https://previsao-temporal.vercel.app)

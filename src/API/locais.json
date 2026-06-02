@@ -1,0 +1,79 @@
+[
+    {
+        "nome": "São Paulo",
+        "id": 0,
+        "slug": "sao-paulo"
+    },
+    {
+        "nome": "Rio de Janeiro",
+        "id": 1,
+        "slug": "rio-de-janeiro"
+    },
+    {
+        "nome": "Salvador",
+        "id": 2,
+        "slug": "salvador"
+    },
+    {
+        "nome": "Brasília",
+        "id": 3,
+        "slug": "brasilia"
+    },
+    {
+        "nome": "Paris",
+        "id": 4,
+        "slug": "paris"
+    },
+    {
+        "nome": "Belo Horizonte",
+        "id": 5,
+        "slug": "belo-horizonte"
+    },
+    {
+        "nome": "Curitíba",
+        "id": 6,
+        "slug": "curitiba"
+    },
+    {
+        "nome": "Nova York",
+        "id": 8,
+        "slug": "nova-york"
+    },
+    {
+        "nome": "Los Angeles",
+        "id": 9,
+        "slug": "los-angeles"
+    },
+    {
+        "nome": "México",
+        "id": 10,
+        "slug": "mexico"
+    },
+    {
+        "nome": "Lisboa",
+        "id": 11,
+        "slug": "lisboa"
+    },
+    {
+        "nome": "Londres",
+        "id": 12,
+        "slug": "londres"
+    },
+    {
+        "nome": "Moscou",
+        "id": 13,
+        "slug": "moscou"
+    },
+    {
+        "nome": "Tóquio",
+        "id": 14,
+        "slug": "toquio"
+    },
+    {
+        "nome": "Ottawa",
+        "id": 15,
+        "slug": "ottawa"
+    }
+    
+
+]

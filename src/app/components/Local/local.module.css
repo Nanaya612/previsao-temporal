@@ -1,0 +1,39 @@
+.local_container{
+    place-self: center;
+    opacity: 0;
+    animation: fadeInUp 0.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+.local_title{
+    font-size: 1.425rem;
+}
+.local_title:hover{
+    transform: scale(1.15);
+    transition: transform 0.3s ease;
+}
+.local_title_link{
+    text-decoration: none;
+    color: #F0FFFF;
+}
+
+@keyframes fadeInUp{
+    from {
+        opacity: 0;
+        transform: translateY(2.5rem);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 1700px){
+    .local_title{
+        font-size: 1.3rem
+    }
+}
+@media(max-width: 600px){
+   .local_title{
+    font-size: 1.225rem;
+   }
+}
+

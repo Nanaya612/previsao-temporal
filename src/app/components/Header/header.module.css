@@ -1,0 +1,13 @@
+.header{
+    display: flex;
+    justify-content: center;
+    border: 1px solid black;
+    margin:0;
+    padding: 1.2rem;
+    background:#00008B;
+    
+}
+.header_title_link{
+    text-decoration: none;
+    color: #F0FFFF;
+}
